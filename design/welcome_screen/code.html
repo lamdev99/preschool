@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Bé Tập Chơi - Welcome</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-container": "#fdd73b",
+                        "on-tertiary-fixed-variant": "#00531d",
+                        "tertiary-fixed": "#96f89f",
+                        "primary-fixed-dim": "#74d1ff",
+                        "tertiary": "#006e29",
+                        "on-tertiary-container": "#00521d",
+                        "error-container": "#ffdad6",
+                        "surface-container-highest": "#e8e2d6",
+                        "error": "#ba1a1a",
+                        "background": "#fff9ed",
+                        "outline-variant": "#bdc8d0",
+                        "on-secondary-fixed-variant": "#554500",
+                        "tertiary-container": "#69c975",
+                        "primary": "#006687",
+                        "primary-fixed": "#c1e8ff",
+                        "secondary-fixed": "#ffe173",
+                        "on-primary-fixed": "#001e2b",
+                        "on-primary-container": "#004c66",
+                        "on-tertiary-fixed": "#002107",
+                        "on-primary": "#ffffff",
+                        "surface-container-high": "#ede8dc",
+                        "inverse-on-surface": "#f6f0e4",
+                        "on-surface-variant": "#3e484f",
+                        "secondary": "#705d00",
+                        "inverse-primary": "#74d1ff",
+                        "on-surface": "#1d1c15",
+                        "inverse-surface": "#333029",
+                        "on-background": "#1d1c15",
+                        "surface-bright": "#fff9ed",
+                        "surface-variant": "#e8e2d6",
+                        "on-error-container": "#93000a",
+                        "primary-container": "#47c1f5",
+                        "surface-tint": "#006687",
+                        "tertiary-fixed-dim": "#7bdb85",
+                        "on-secondary-fixed": "#221b00",
+                        "on-error": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed-variant": "#004d67",
+                        "on-secondary-container": "#715d00",
+                        "surface": "#fff9ed",
+                        "surface-container": "#f3ede1",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed-dim": "#e8c426",
+                        "surface-dim": "#dfd9ce",
+                        "on-secondary": "#ffffff",
+                        "surface-container-low": "#f9f3e7",
+                        "outline": "#6e7980"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "24px",
+                        "lg": "40px",
+                        "margin": "32px",
+                        "xl": "64px",
+                        "sm": "12px",
+                        "gutter": "24px",
+                        "unit": "8px",
+                        "xs": "4px"
+                    },
+                    "fontFamily": {
+                        "display-xl": ["Plus Jakarta Sans"],
+                        "label-bold": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "display-xl": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "label-bold": ["16px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "1.4", "fontWeight": "700" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.3", "fontWeight": "700" }],
+                        "body-lg": ["20px", { "lineHeight": "1.5", "fontWeight": "600" }],
+                        "body-md": ["18px", { "lineHeight": "1.5", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 700, 'GRAD' 0, 'opsz' 48;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-primary-fixed min-h-screen flex items-center justify-center font-body-md overflow-hidden relative selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- Decorative Sky Background with Clouds -->
+<div class="absolute inset-0 z-0 pointer-events-none" style="background: linear-gradient(to bottom, #74d1ff 0%, #c1e8ff 100%);">
+<!-- Clouds -->
+<div class="absolute top-12 left-10 opacity-80" data-alt="Soft, fluffy cartoon-style white cloud floating in a clear blue sky">
+<svg fill="none" height="100" viewbox="0 0 180 100" width="180" xmlns="http://www.w3.org/2000/svg">
+<path d="M48 95C21.4903 95 0 73.5097 0 47C0 20.4903 21.4903 -1 48 -1C69.0431 -1 86.914 12.551 93.3073 31.5794C97.1086 30.548 101.127 30 105.25 30C132.864 30 155.25 52.3858 155.25 80C155.25 80.334 155.247 80.667 155.24 80.9992C156.481 80.3478 157.854 80 159.3 80C168.136 80 175.3 87.1634 175.3 96C175.3 104.837 168.136 112 159.3 112H48C21.4903 112 0 90.5097 0 64C0 37.4903 21.4903 16 48 16V95Z" fill="white" fill-opacity="0.9"></path>
+<path d="M50 85C27.9086 85 10 67.0914 10 45C10 22.9086 27.9086 5 50 5C68.4239 5 83.9298 17.4718 88.5831 34.6186C92.2036 33.5684 96.0463 33 100 33C124.853 33 145 53.1472 145 78C145 78.3496 144.996 78.6983 144.988 79.0461C146.42 78.3614 148.044 78 149.75 78C158.034 78 164.75 84.7157 164.75 93C164.75 101.284 158.034 108 149.75 108H50C27.9086 108 10 90.0914 10 68C10 45.9086 27.9086 28 50 28V85Z" fill="#F0F9FF"></path>
+</svg>
+</div>
+<div class="absolute top-32 right-12 opacity-90 scale-125" data-alt="Soft, fluffy cartoon-style white cloud with soft blue shading">
+<svg fill="none" height="120" viewbox="0 0 220 120" width="220" xmlns="http://www.w3.org/2000/svg">
+<path d="M60 115C26.8629 115 0 88.1371 0 55C0 21.8629 26.8629 -5 60 -5C85.5562 -5 107.387 11.0269 116.035 34.0205C121.268 32.6105 126.804 31.8571 132.5 31.8571C168.674 31.8571 198 61.1827 198 97.3571C198 97.9044 197.994 98.4507 197.983 98.9959C199.782 98.2711 201.761 97.8571 203.857 97.8571C215.118 97.8571 224.25 106.989 224.25 118.25C224.25 129.511 215.118 138.643 203.857 138.643H60C26.8629 138.643 0 111.78 0 78.6429C0 45.5058 26.8629 18.6429 60 18.6429V115Z" fill="white" fill-opacity="0.9"></path>
+<path d="M62 105C33.2812 105 10 81.7188 10 53C10 24.2812 33.2812 1 62 1C84.3468 1 103.541 15.6599 109.919 36.3195C114.398 34.9084 119.167 34.1429 124.107 34.1429C155.337 34.1429 180.643 59.4485 180.643 90.6786C180.643 91.1966 180.638 91.7142 180.627 92.2307C182.162 91.666 183.843 91.3571 185.607 91.3571C195.459 91.3571 203.429 99.3263 203.429 109.179C203.429 119.031 195.459 127 185.607 127H62C33.2812 127 10 103.719 10 75C10 46.2812 33.2812 23 62 23V105Z" fill="#F0F9FF"></path>
+</svg>
+</div>
+<div class="absolute bottom-20 left-1/4 opacity-60 scale-75" data-alt="Small fluffy white cloud in sky background">
+<svg fill="none" height="100" viewbox="0 0 180 100" width="180" xmlns="http://www.w3.org/2000/svg">
+<path d="M48 95C21.4903 95 0 73.5097 0 47C0 20.4903 21.4903 -1 48 -1C69.0431 -1 86.914 12.551 93.3073 31.5794C97.1086 30.548 101.127 30 105.25 30C132.864 30 155.25 52.3858 155.25 80C155.25 80.334 155.247 80.667 155.24 80.9992C156.481 80.3478 157.854 80 159.3 80C168.136 80 175.3 87.1634 175.3 96C175.3 104.837 168.136 112 159.3 112H48C21.4903 112 0 90.5097 0 64C0 37.4903 21.4903 16 48 16V95Z" fill="white" fill-opacity="0.8"></path>
+</svg>
+</div>
+<!-- Sun -->
+<div class="absolute top-10 right-1/4 w-32 h-32 bg-secondary-fixed rounded-full shadow-[0_0_60px_rgba(255,225,115,0.8)] opacity-90"></div>
+</div>
+<!-- Main Content Container (Wooden Board Style) -->
+<main class="relative z-10 w-full max-w-[720px] mx-auto px-6 pt-12 pb-16 flex flex-col items-center gap-10 bg-surface-bright rounded-4xl border-8 border-surface-container-highest shadow-[0_16px_0_0_#dfd9ce] md:mx-8">
+<!-- Header / Logo Area -->
+<header class="text-center w-full">
+<h1 class="font-display-xl text-primary drop-shadow-[0_4px_0_#c1e8ff] tracking-tight">Bé Tập Chơi</h1>
+<p class="font-headline-md text-on-surface-variant mt-2">Cùng khám phá thế giới nhé!</p>
+</header>
+<!-- Mascot Area -->
+<div class="relative w-64 h-64 md:w-80 md:h-80 flex items-center justify-center">
+<!-- Glow behind mascot -->
+<div class="absolute inset-0 bg-primary-fixed-dim rounded-full opacity-40 blur-3xl"></div>
+<div class="relative w-full h-full rounded-full border-8 border-white bg-primary-fixed overflow-hidden shadow-[0_8px_0_0_#bdc8d0]">
+<img alt="Friendly cartoon panda character smiling warmly" class="w-full h-full object-cover" data-alt="A highly stylized, friendly, 3D cartoon panda face with big cute eyes, soft round shapes, looking directly at the camera with a welcoming smile, bright clear lighting, on a solid light blue background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1ZkyEqRKQ_B7Qv0I6xDR9toiTiFQVl9-ofvP5mX_Va1vlO-SFLmbEC63efKPdM7cf_WrEKs1zgZf29JnN63tCEHRqNPtX-_mXpdO5wihFsCzs-8XzAgz9uxifNhBQ2i9bTkrWTU6JdBzA9tSV7L7YIjbABysl9ia1toi-eIb2bArAX1vk2dRHMGmp03v-zmLmb-w14qmElwkH9sjpyfKxszNG2raKIUq585AuhAoXmU2tZ1ZnzLjYqjLSzefs99OHat2xprQubS4"/>
+</div>
+<!-- Decorative Stars around Mascot -->
+<span class="material-symbols-outlined absolute -top-4 -right-4 text-secondary-container text-5xl rotate-12 drop-shadow-[0_4px_0_#e8c426]" data-weight="fill">star</span>
+<span class="material-symbols-outlined absolute bottom-4 -left-6 text-tertiary-fixed text-4xl -rotate-12 drop-shadow-[0_4px_0_#7bdb85]" data-weight="fill">star</span>
+</div>
+<!-- Input Area (Chunky) -->
+<div class="w-full max-w-md flex flex-col gap-4">
+<label class="font-headline-lg text-on-primary-container text-center" for="child-name">Nhập tên của bé</label>
+<div class="relative">
+<input class="w-full bg-white border-4 border-outline-variant rounded-full py-5 px-8 font-headline-md text-on-surface text-center placeholder:text-outline focus:outline-none focus:border-primary-container focus:ring-0 shadow-[inset_0_4px_8px_rgba(0,0,0,0.05)] transition-colors" id="child-name" placeholder="Tên bé là..." type="text"/>
+<!-- Inner icon just for fun -->
+<span class="material-symbols-outlined absolute right-6 top-1/2 -translate-y-1/2 text-primary-container text-3xl">edit</span>
+</div>
+</div>
+<!-- Play Button (Massive & Vibrant) -->
+<button class="group relative inline-flex items-center justify-center gap-4 bg-tertiary-container hover:bg-tertiary-fixed-dim text-on-tertiary-fixed-variant font-display-xl py-6 px-16 rounded-full border-4 border-on-tertiary-fixed-variant shadow-[0_12px_0_0_#00521d] active:shadow-[0_0px_0_0_#00521d] active:translate-y-3 transition-all duration-150 w-full max-w-sm mt-4">
+<span>Chơi ngay</span>
+<span class="material-symbols-outlined text-5xl" data-weight="fill">play_arrow</span>
+<!-- Highlight/Glow effect -->
+<div class="absolute inset-0 rounded-full border-[6px] border-white/20 pointer-events-none"></div>
+</button>
+</main>
+<!-- Navigation Shell (Suppressed as per rules for Entry/Welcome screen) -->
+<!-- The prompt specifies this is the Welcome/Entry screen. 
+         According to The "Semantic Shell" Mandate: "Automatic Suppression: You MUST exclude the navigation shell if the page intent is: Linear/Transactional: Login, Sign-up, Onboarding..."
+         Therefore, TopAppBar and BottomNavBar are NOT rendered here. -->
+</body></html>
